@@ -1,0 +1,9 @@
+data/
+runs/
+*.csv
+*.npz
+*.zip
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+avito_worker.py
